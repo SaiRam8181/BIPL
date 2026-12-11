@@ -1,0 +1,3 @@
+../LoRaWAN/App/app_lorawan.c:69:6:MX_LoRaWAN_Init	3
+../LoRaWAN/App/app_lorawan.c:100:6:MX_LoRaWAN_Process	2
+../LoRaWAN/App/app_lorawan.c:125:6:MX_LoRaWAN_DEInit	1

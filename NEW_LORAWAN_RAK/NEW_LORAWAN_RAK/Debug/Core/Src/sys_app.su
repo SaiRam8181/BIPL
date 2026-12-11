@@ -1,0 +1,13 @@
+../Core/Src/sys_app.c:309:13:tiny_snprintf_like.constprop	16	static
+../Core/Src/sys_app.c:273:13:TimestampNow	32	static
+../Core/Src/sys_app.c:90:6:SystemApp_Init	8	static
+../Core/Src/sys_app.c:153:6:UTIL_SEQ_Idle	0	static
+../Core/Src/sys_app.c:163:9:GetBatteryLevel	8	static
+../Core/Src/sys_app.c:195:9:GetTemperatureLevel	32	static
+../Core/Src/sys_app.c:209:6:GetUniqueId	16	static
+../Core/Src/sys_app.c:250:6:GetDevAddr	16	static
+../Core/Src/sys_app.c:287:6:UTIL_ADV_TRACE_PreSendHook	0	static
+../Core/Src/sys_app.c:298:6:UTIL_ADV_TRACE_PostSendHook	0	static
+../Core/Src/sys_app.c:332:19:HAL_InitTick	0	static
+../Core/Src/sys_app.c:347:10:HAL_GetTick	0	static
+../Core/Src/sys_app.c:379:6:HAL_Delay	8	static

@@ -1,0 +1,10 @@
+../LoRaWAN/App/subghz_phy_app.c:387:13:OnRxError	1
+../LoRaWAN/App/subghz_phy_app.c:334:13:OnTxTimeout	1
+../LoRaWAN/App/subghz_phy_app.c:279:13:OnTxDone	1
+../LoRaWAN/App/subghz_phy_app.c:418:13:onLorawanTimerEvent	1
+../LoRaWAN/App/subghz_phy_app.c:345:13:OnRxTimeout	5
+../LoRaWAN/App/subghz_phy_app.c:290:13:OnRxDone	4
+../LoRaWAN/App/subghz_phy_app.c:177:6:SubghzApp_Init	1
+../LoRaWAN/App/subghz_phy_app.c:399:6:switch_lorawan	1
+../LoRaWAN/App/subghz_phy_app.c:440:13:PingPong_Process	28
+../LoRaWAN/App/subghz_phy_app.c:425:6:Timeout_switch_lorawan	2

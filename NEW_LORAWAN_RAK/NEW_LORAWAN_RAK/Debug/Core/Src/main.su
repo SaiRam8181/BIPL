@@ -1,0 +1,17 @@
+../Core/Src/main.c:96:5:_write	8	static
+../Core/Src/main.c:102:5:_read	32	static
+../Core/Src/main.c:118:9:uhal_flash_write	16	static
+../Core/Src/main.c:143:9:uhal_flash_read	8	static
+../Core/Src/main.c:149:9:uhal_flash_erase	24	static
+../Core/Src/main.c:246:9:flash_read	64	static
+../Core/Src/main.c:297:9:flash_erase	24	static
+../Core/Src/main.c:359:6:compare_page_buff	1064	dynamic,bounded
+../Core/Src/main.c:175:9:flash_write	64	static
+../Core/Src/main.c:387:6:sendData	16	static
+../Core/Src/main.c:397:6:HAL_UARTEx_RxEventCallback	16	static
+../Core/Src/main.c:417:6:meter_data	64	static
+../Core/Src/main.c:693:6:SystemClock_Config	112	static,ignoring_inline_asm
+../Core/Src/main.c:777:10:GenerateRandomNumber	16	static
+../Core/Src/main.c:796:6:Radar_Init	48	static,ignoring_inline_asm
+../Core/Src/main.c:594:5:main	32	static
+../Core/Src/main.c:883:6:Error_Handler	0	static,ignoring_inline_asm
